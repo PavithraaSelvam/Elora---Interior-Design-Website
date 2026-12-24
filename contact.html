@@ -1,0 +1,443 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Contact | Elora Studio</title>
+
+    <script>document.documentElement.classList.add('js');try{if(!sessionStorage.getItem('elora-pl'))document.documentElement.classList.add('pl')}catch(e){}try{var t=localStorage.getItem('elora-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Jost:wght@400;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+        <div class="wrap">
+
+            <nav>
+                <a class="logo" href="index.html"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path class="arch" d="M7 36V19a13 13 0 0 1 26 0v17"/><path class="eb" d="M15 14v15M15 14h10M15 21.5h6M15 29h10"/><circle class="bulb" cx="27.5" cy="21.5" r="2.2" fill="var(--gold)" stroke="none"/><path d="M3 36.5h34" stroke="var(--gold)"/></svg><span>Elora Studio</span></a>
+
+                <button class="menu" aria-expanded="false">
+                    Menu
+                </button>
+
+                <ul><li> <a class="btn" href="booking.html"> Book a Visit </a> </li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="process.html">Process</a></li>
+                    <li><a href="quote.html">Get a Quote</a></li>
+
+                    <li>
+                        <a href="contact.html" class="on" aria-current="page">
+                            Contact
+                        </a>
+                    </li>
+
+                    
+                <li class="logout-item"><form action="/logout" method="post"><button type="submit" class="logout-btn">Log out</button></form></li>
+</ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main>
+
+        <!-- Page Heading -->
+
+        <section
+            class="phead"
+            style="--bg:url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=2200&q=85')"
+        >
+            <div class="wrap">
+
+                <h1>Your Dream Space Begins
+                    <br> With a Conversation</h1>
+
+                <p>
+                    Walk in, call, or send us a message.
+                    We reply within one working day.
+                </p>
+
+                <div class="crumb">
+                    <a href="index.html">Home</a> /
+                    <span>Contact</span>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+
+        <section class="book" id="message">
+            <div class="book-grid landing">
+
+                <!-- LEFT: FORM -->
+
+                <form data-v data-subject="Contact message" novalidate>
+
+                    <h2>Send us a message</h2>
+                    <p class="sub">Tell us a little about what you need. We reply within one working day.</p>
+
+                    <h3 class="fs">About you</h3>
+
+                    <div class="row">
+                        <label>
+                            Name
+                            <input data-r autocomplete="name" placeholder="Your full name">
+                            <span class="err"></span>
+                        </label>
+
+                        <label>
+                            Mobile
+                            <input type="tel" data-r autocomplete="tel" placeholder="10-digit mobile number">
+                            <span class="err"></span>
+                        </label>
+                    </div>
+
+                    <div class="row">
+                        <label>
+                            Email
+                            <input type="email" data-r autocomplete="email" placeholder="name@mail.com">
+                            <span class="err"></span>
+                        </label>
+
+                        <label>
+                            Area or locality
+                            <input autocomplete="address-level2" placeholder="e.g. Anna Nagar, Adyar">
+                            <span class="err"></span>
+                        </label>
+                    </div>
+
+                    <h3 class="fs">Your enquiry</h3>
+
+                    <div class="row">
+                        <label>
+                            Enquiry type
+                            <select data-r>
+                                <option value="">Choose one</option>
+                                <option>General enquiry</option>
+                                <option>Home interiors</option>
+                                <option>Modular kitchen</option>
+                                <option>Wardrobes and storage</option>
+                                <option>Office interiors</option>
+                                <option>Warranty or after-sales</option>
+                                <option>Other</option>
+                            </select>
+                            <span class="err"></span>
+                        </label>
+
+                        <label>
+                            Approximate budget
+                            <select>
+                                <option value="">Choose one</option>
+                                <option>Under ₹5 lakh</option>
+                                <option>₹5 to 10 lakh</option>
+                                <option>₹10 to 20 lakh</option>
+                                <option>₹20 to 40 lakh</option>
+                                <option>Above ₹40 lakh</option>
+                                <option>Not sure yet</option>
+                            </select>
+                            <span class="err"></span>
+                        </label>
+                    </div>
+
+                    <div class="row">
+                        <label>
+                            Best way to reach you
+                            <select>
+                                <option value="">Choose one</option>
+                                <option>Phone call</option>
+                                <option>WhatsApp</option>
+                                <option>Email</option>
+                            </select>
+                            <span class="err"></span>
+                        </label>
+
+                        <label>
+                            Best time to reach you
+                            <select>
+                                <option value="">Choose one</option>
+                                <option>Morning (10 am to 12 pm)</option>
+                                <option>Afternoon (12 pm to 3 pm)</option>
+                                <option>Evening (4 pm to 7 pm)</option>
+                            </select>
+                            <span class="err"></span>
+                        </label>
+                    </div>
+
+                    <label>
+                        Message
+                        <textarea rows="5" data-r placeholder="Tell us about your space, your ideas and your timeline"></textarea>
+                        <span class="err"></span>
+                    </label>
+
+                    <button class="btn">Send message</button>
+
+                    <div class="ok" tabindex="-1" role="status">
+                        Message sent. We will reply soon.
+                    </div>
+
+                </form>
+
+
+                <!-- RIGHT: IMAGE WITH TEXT OVER IT -->
+
+                <aside class="book-info land rv" style="--bg:url('https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=70')">
+
+                    <span class="land-tag">Elora Studio &middot; Chennai &middot; Since 2015</span>
+
+                    <div class="land-body">
+
+                        <h2>Come and see our samples</h2>
+
+                        <p>
+                            Drop in during studio hours, touch the fabrics and woods,
+                            and talk to a designer over a cup of tea.
+                        </p>
+
+                        <div class="cinfo">
+                            <div><b>Studio</b><span>27 Cotton Mill Road, Nungambakkam, Chennai 600034</span></div>
+                            <div><b>Phone</b><a href="tel:+917708484377">+91 77084 84377</a></div>
+                            <div><b>Email</b><a href="mailto:pavithraaselvam7@gmail.com">pavithraaselvam7@gmail.com</a></div>
+                            <div><b>Hours</b><span>Mon to Sat, 9:30 am to 6:30 pm</span></div>
+                        </div>
+
+                        <div class="land-stats">
+                            <div><strong>1 day</strong><span>Reply time</span></div>
+                            <div><strong>3 years</strong><span>Workmanship warranty</span></div>
+                            <div><strong>Free</strong><span>Site visit</span></div>
+                        </div>
+
+                    </div>
+
+                </aside>
+
+            </div>
+        </section>
+
+        <!-- ================= OTHER WAYS TO REACH US ================= -->
+
+        <section class="qc-section">
+            <div class="wrap">
+
+                <div class="faq-heading">
+                    <h2>Other ways to reach us</h2>
+                    <p class="lead">Choose whatever is easiest. A real person answers every message.</p>
+                </div>
+
+                <div class="qc-grid">
+
+                    <a class="qc rv" href="https://www.google.com/maps/search/?api=1&query=27+Cotton+Mill+Road+Nungambakkam+Chennai+600034" target="_blank" rel="noopener">
+                        <span class="qc-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                        <b>Visit the studio</b>
+                        <span>27 Cotton Mill Road, Nungambakkam, Chennai 600034</span>
+                        <em>Get directions &rarr;</em>
+                    </a>
+
+                    <a class="qc rv" href="tel:+917708484377">
+                        <span class="qc-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+                        <b>Call us</b>
+                        <span>+91 77084 84377<br>Mon to Sat, 9:30 am to 6:30 pm</span>
+                        <em>Call now &rarr;</em>
+                    </a>
+
+                    <a class="qc rv" href="https://wa.me/917708484377" target="_blank" rel="noopener">
+                        <span class="qc-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span>
+                        <b>WhatsApp</b>
+                        <span>Send photos of your space and quick questions.</span>
+                        <em>Start a chat &rarr;</em>
+                    </a>
+
+                    <a class="qc rv" href="mailto:pavithraaselvam7@gmail.com">
+                        <span class="qc-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+                        <b>Email us</b>
+                        <span>pavithraaselvam7@gmail.com<br>We reply within one working day.</span>
+                        <em>Write to us &rarr;</em>
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= PICK YOUR PATH ================= -->
+
+        <section class="path-section">
+            <div class="wrap">
+
+                <div class="faq-heading">
+                    <h2>Not sure where to start?</h2>
+                    <p class="lead">Pick what sounds like you. All three are free and have no obligation.</p>
+                </div>
+
+                <div class="path-grid">
+
+                    <a class="path rv" href="quote.html">
+                        <small>01 &middot; I want a price</small>
+                        <h3>Get a quote</h3>
+                        <p>Move the sliders and see an estimated range in seconds, then send your details.</p>
+                        <em>Open the calculator &rarr;</em>
+                    </a>
+
+                    <a class="path rv" href="booking.html">
+                        <small>02 &middot; I'm ready to meet</small>
+                        <h3>Book a free visit</h3>
+                        <p>A designer measures your space and talks through your ideas in about an hour.</p>
+                        <em>Choose a slot &rarr;</em>
+                    </a>
+
+                    <a class="path rv" href="#message">
+                        <small>03 &middot; I just have a question</small>
+                        <h3>Send a message</h3>
+                        <p>Ask anything about services, timelines, warranty or finance. We reply within a working day.</p>
+                        <em>Go to the form &rarr;</em>
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= HOURS + MAP ================= -->
+
+        <section class="find-section">
+            <div class="wrap find-grid">
+
+                <div class="find-info rv">
+
+                    <h2>Find the studio</h2>
+                    <p>Our samples of fabric, wood and stone are laid out for you to touch and compare.</p>
+
+                    <table class="hours">
+                        <tr><th>Monday to Saturday</th><td>9:30 am to 6:30 pm</td></tr>
+                        <tr><th>Sunday</th><td>Closed</td></tr>
+                    </table>
+
+                    <ul class="find-list">
+                        <li><b>Address</b> 27 Cotton Mill Road, Nungambakkam, Chennai 600034</li>
+                        <li><b>We serve</b> Chennai, Chengalpattu and Kancheepuram</li>
+                        <li><b>Site visits</b> Free, about an hour, Monday to Saturday</li>
+                    </ul>
+
+                    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=27+Cotton+Mill+Road+Nungambakkam+Chennai+600034" target="_blank" rel="noopener">Get directions</a>
+
+                </div>
+
+                <div class="map-wrap rv">
+                    <iframe title="Map of Nungambakkam, Chennai" loading="lazy" src="https://www.google.com/maps?q=Nungambakkam,Chennai&output=embed"></iframe>
+                </div>
+
+            </div>
+        </section>
+
+
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="wrap grid">
+
+            <!-- About -->
+
+            <div>
+                <h3 class="flogo"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path class="arch" d="M7 36V19a13 13 0 0 1 26 0v17"/><path class="eb" d="M15 14v15M15 14h10M15 21.5h6M15 29h10"/><circle class="bulb" cx="27.5" cy="21.5" r="2.2" fill="var(--gold)" stroke="none"/><path d="M3 36.5h34" stroke="var(--gold)"/></svg><span>Elora Studio</span></h3>
+
+                <p>
+                    Thoughtful homes and workplaces across Chennai
+                    since 2015.
+                </p>
+            </div>
+
+
+            <!-- Quick Links -->
+
+            <div>
+                <a href="about.html">About</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="services.html">Services</a>
+                <a href="process.html">Process</a>
+                
+                <a href="quote.html">Get a Quote</a>
+                <a href="contact.html">Contact</a>
+                <a href="booking.html">Book a Visit</a>
+            </div>
+
+
+            <!-- Studio Hours -->
+
+            <div>
+                <p>
+                    Studio hours<br>
+                    Mon to Sat, 9:30 am to 6:30 pm
+                </p>
+            </div>
+
+
+            <!-- Contact Details -->
+
+            <div>
+                <p>
+                    27 Cotton Mill Road, Nungambakkam<br>
+                    Chennai 600034<br>
+                    +91 77084 84377<br>
+                    pavithraaselvam7@gmail.com
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- Copyright -->
+
+        <div class="wrap">
+            <p style="margin-top:32px;font-size:.85rem;opacity:.7">
+                © 2026 Elora Studio. Student project with sample content.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <!-- WhatsApp Button -->
+
+    <a class="wa" href="https://wa.me/919876543210">
+        WhatsApp us
+    </a>
+
+
+    <!-- Main JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+

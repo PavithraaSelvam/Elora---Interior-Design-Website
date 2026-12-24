@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Registered users | Elora Studio</title>
+    <style>
+        body { font-family: system-ui, sans-serif; margin: 2rem; color: #17201b; background: #f2f4f0; }
+        h1 { font-weight: 600; }
+        table { border-collapse: collapse; width: 100%; max-width: 800px; background: #fff; }
+        th, td { padding: 0.7rem 1rem; text-align: left; border-bottom: 1px solid #d5dbd4; }
+        th { background: #2b4a3c; color: #fff; }
+        a { color: #2b4a3c; }
+    </style>
+</head>
+<body>
+    <h1>Registered users ({{ users|length }})</h1>
+    <table>
+        <tr><th>ID</th><th>Name</th><th>Email</th><th>Registered</th></tr>
+        {% for u in users %}
+        <tr><td>{{ u['id'] }}</td><td>{{ u['name'] }}</td><td>{{ u['email'] }}</td><td>{{ u['created_at'] }}</td></tr>
+        {% endfor %}
+    </table>
+    <p><a href="/">Back to the site</a></p>
+</body>
+</html>

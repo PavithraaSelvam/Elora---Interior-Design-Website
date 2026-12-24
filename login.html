@@ -1,0 +1,143 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Welcome | Elora Studio</title>
+    <script>try{var t=localStorage.getItem('elora-theme');if(t&&t!=='emerald')document.documentElement.dataset.theme=t}catch(e){}</script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='auth.css') }}">
+</head>
+<body class="auth-body">
+    {% set mode = mode|default('login') %}
+    <main class="auth-shell">
+
+        <aside class="auth-side" id="side">
+            <span class="auth-glow" aria-hidden="true"></span>
+            <div class="auth-panels" aria-hidden="true"><i style="--d:0s"></i><i style="--d:.09s"></i><i style="--d:.18s"></i><i style="--d:.27s"></i><i style="--d:.36s"></i><i style="--d:.45s"></i><i style="--d:.54s"></i></div>
+            <a class="auth-brand" href="/login"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5v30"/><path d="M10 5h22"/><path d="M10 20h13"/><path d="M10 35h22"/><g class="lg-lamp"><path d="M26 5v5" stroke="var(--gold)" stroke-width="1.6"/><path d="M21.5 15.5l1.7-5.5h5.6l1.7 5.5z" fill="var(--gold)" stroke="none"/><circle class="bulb" cx="26" cy="18.2" r="1.8" fill="var(--gold)" stroke="none"/></g><path d="M24 35v-3.5h6V35" stroke-width="2"/><path d="M27 31.5c0-3-2-4.5-3.5-5M27 31.5c0-3 2-4.5 3.5-5" stroke="var(--gold)" stroke-width="1.6"/></svg><span>Elora Studio</span></a>
+
+            <div class="auth-copy">
+                <p class="auth-eyebrow" id="eyebrow">{% if mode == 'register' %}Create your account{% else %}Log in to continue{% endif %}</p>
+                <h1 class="auth-tagline" id="tagline">{% if mode == 'register' %}Join Elora Studio.{% else %}Welcome back.{% endif %}</h1>
+                <p class="auth-sub">Thoughtful homes and workplaces across Chennai since 2015.</p>
+                <ul class="auth-points">
+                    <li>3-year warranty</li>
+                    <li>One team, one price</li>
+                    <li>Chennai since 2015</li>
+                </ul>
+            </div>
+        </aside>
+
+        <section class="auth-main">
+            <div class="auth-themes" id="themes" role="group" aria-label="Colour theme"></div>
+
+            <div class="auth-card">
+                <div class="auth-tabs" role="tablist">
+                    <a href="/login" id="tab-login" role="tab" class="{{ 'active' if mode != 'register' else '' }}">Log in</a>
+                    <a href="/register" id="tab-register" role="tab" class="{{ 'active' if mode == 'register' else '' }}">Create account</a>
+                </div>
+
+                {% with messages = get_flashed_messages(with_categories=true) %}
+                  {% for category, message in messages %}
+                    <p class="auth-flash {{ category }}" role="alert">{{ message }}</p>
+                  {% endfor %}
+                {% endwith %}
+
+                <form id="login-form" method="post" class="auth-form" novalidate
+                      action="{{ url_for('auth.login', next=request.args.get('next')) }}"
+                      {% if mode == 'register' %}hidden{% endif %}>
+                    <label>Email
+                        <input id="login-email" name="email" type="email" value="{{ email or '' }}" autocomplete="email" required>
+                    </label>
+                    <label>Password
+                        <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+                    </label>
+                    <button type="submit" class="auth-btn">Log in</button>
+                </form>
+
+                <form id="register-form" method="post" class="auth-form" novalidate
+                      action="{{ url_for('auth.register') }}"
+                      {% if mode != 'register' %}hidden{% endif %}>
+                    <label>Name
+                        <input id="reg-name" name="name" type="text" value="{{ name or '' }}" autocomplete="name" required>
+                    </label>
+                    <label>Email
+                        <input id="reg-email" name="email" type="email" value="{{ email or '' }}" autocomplete="email" required>
+                    </label>
+                    <label>Password <span class="hint">(at least 8 characters)</span>
+                        <input id="reg-password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+                    </label>
+                    <label>Confirm password
+                        <input id="reg-confirm" name="confirm" type="password" autocomplete="new-password" required>
+                    </label>
+                    <button type="submit" class="auth-btn">Create account</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script>
+    (function () {
+        var root = document.documentElement;
+        var forms = { login: document.getElementById('login-form'), register: document.getElementById('register-form') };
+        var tabs = { login: document.getElementById('tab-login'), register: document.getElementById('tab-register') };
+        var tagline = document.getElementById('tagline');
+        var eyebrow = document.getElementById('eyebrow');
+        var copy = {
+            login:    { e: 'Log in to continue',   t: 'Welcome back.' },
+            register: { e: 'Create your account',  t: 'Join Elora Studio.' }
+        };
+
+        function words(text, start) {
+            tagline.setAttribute('aria-label', text);
+            tagline.innerHTML = text.split(' ').map(function (w, i) {
+                return '<span class="w" aria-hidden="true"><span style="--d:' + (start + i * 0.15).toFixed(2) + 's">' + w + '</span></span>';
+            }).join(' ');
+        }
+        function show(mode) {
+            Object.keys(forms).forEach(function (k) {
+                forms[k].hidden = (k !== mode);
+                tabs[k].classList.toggle('active', k === mode);
+                tabs[k].setAttribute('aria-selected', k === mode);
+            });
+            words(copy[mode].t, 0.1);
+            eyebrow.textContent = copy[mode].e;
+            document.querySelectorAll('.auth-flash').forEach(function (el) { el.remove(); });
+            var first = forms[mode].querySelector('input');
+            if (first) first.focus();
+        }
+
+        Object.keys(tabs).forEach(function (mode) {
+            tabs[mode].addEventListener('click', function (e) {
+                e.preventDefault();
+                show(mode);
+                history.replaceState(null, '', '/' + mode + location.search);
+            });
+        });
+       words(copy[forms.register.hidden ? 'login' : 'register'].t, 1.15);
+        /* colour themes: same four as your site, and the choice is shared with it */
+        var themes = [
+            ['emerald', '#0F3D33', '#C8A25E', 'Emerald'],
+            ['plum',    '#3B1D3A', '#D9A66C', 'Plum'],
+            ['teal',    '#0E3B43', '#D4A373', 'Teal'],
+            ['navy',    '#14284B', '#C9A24B', 'Classic navy']
+        ];
+        var box = document.getElementById('themes');
+        var apply = function (name) {
+            if (name === 'emerald') delete root.dataset.theme; else root.dataset.theme = name;
+            try { localStorage.setItem('elora-theme', name); } catch (e) {}
+            box.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.t === name)); });
+        };
+        themes.forEach(function (t) {
+            var b = document.createElement('button');
+            b.type = 'button'; b.dataset.t = t[0]; b.title = t[3];
+            b.setAttribute('aria-label', t[3] + ' theme');
+            b.style.setProperty('--a', t[1]); b.style.setProperty('--b', t[2]);
+            b.onclick = function () { apply(t[0]); };
+            box.appendChild(b);
+        });
+        apply(root.dataset.theme || 'emerald');
+    })();
+    </script>
+</body>
+</html>

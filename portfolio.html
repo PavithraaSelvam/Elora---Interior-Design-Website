@@ -1,0 +1,497 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Portfolio | Elora Studio</title>
+
+    <script>document.documentElement.classList.add('js');try{if(!sessionStorage.getItem('elora-pl'))document.documentElement.classList.add('pl')}catch(e){}try{var t=localStorage.getItem('elora-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Jost:wght@400;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+        <div class="wrap">
+
+            <nav>
+                <a class="logo" href="index.html"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path class="arch" d="M7 36V19a13 13 0 0 1 26 0v17"/><path class="eb" d="M15 14v15M15 14h10M15 21.5h6M15 29h10"/><circle class="bulb" cx="27.5" cy="21.5" r="2.2" fill="var(--gold)" stroke="none"/><path d="M3 36.5h34" stroke="var(--gold)"/></svg><span>Elora Studio</span></a>
+
+                <button class="menu" aria-expanded="false">
+                    Menu
+                </button>
+
+                <ul><li> <a class="btn" href="booking.html"> Book a Visit </a> </li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+
+                    <li>
+                        <a href="portfolio.html" class="on" aria-current="page">
+                            Portfolio
+                        </a>
+                    </li>
+
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="process.html">Process</a></li>
+                    <li><a href="quote.html">Get a Quote</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+
+                    
+                <li class="logout-item"><form action="/logout" method="post"><button type="submit" class="logout-btn">Log out</button></form></li>
+</ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main>
+
+        <!-- Portfolio Page Heading -->
+
+        <section
+            class="phead"
+            style="--bg:url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=2200&q=85')"
+        >
+            <div class="wrap">
+
+                <h1>Explore the Art 
+                    <br>of Beautiful Living</h1>
+
+                <p>
+                    Twelve recent projects across Chennai.
+                    Click any tile to see it larger.
+                </p>
+
+                <div class="crumb">
+                    <a href="index.html">Home</a> /
+                    <span>Portfolio</span>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= PROJECT GALLERY ================= -->
+
+        <section>
+            <div class="wrap">
+
+                <!-- Category Filters -->
+
+                <div class="filters">
+                    <button class="on" data-f="all">All</button>
+                    <button data-f="living">Living</button>
+                    <button data-f="bedroom">Bedroom</button>
+                    <button data-f="kitchen">Kitchen</button>
+                    <button data-f="office">Office</button>
+                </div>
+
+
+                <!-- Project Cards -->
+
+                <div class="grid g4">
+
+                    <!-- Project 1 -->
+
+                    <div
+                        class="tile rv"
+                        data-cat="living"
+                        tabindex="0"
+                        role="button"
+                        data-cap="Harbour Light Residence, Besant Nagar. 1,450 sq ft, ₹32 lakh"
+                    >
+                        <img
+                            src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=70"
+                            alt="Harbour Light Residence"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <div class="cap">
+                            <b>Harbour Light Residence</b>
+                            <span>Besant Nagar</span>
+                        </div>
+                    </div>
+
+
+                    <!-- Project 2 -->
+
+                    <div
+                        class="tile rv"
+                        data-cat="bedroom"
+                        tabindex="0"
+                        role="button"
+                        data-cap="Teak and Linen Bedroom, Velachery. 320 sq ft, ₹6.5 lakh"
+                    >
+                        <img
+                            src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=900&q=70"
+                            alt="Teak and Linen Bedroom"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <div class="cap">
+                            <b>Teak and Linen Bedroom</b>
+                            <span>Velachery</span>
+                        </div>
+                    </div>
+
+
+                    <!-- Project 3 -->
+
+                    <div
+                        class="tile rv"
+                        data-cat="kitchen"
+                        tabindex="0"
+                        role="button"
+                        data-cap="Midnight Galley, Anna Nagar. 180 sq ft, ₹7.8 lakh"
+                    >
+                        <img
+                            src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=70"
+                            alt="Midnight Galley"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <div class="cap">
+                            <b>Midnight Galley</b>
+                            <span>Anna Nagar</span>
+                        </div>
+                    </div>
+
+
+                    <!-- Project 4 -->
+
+                    <div
+                        class="tile rv"
+                        data-cat="office"
+                        tabindex="0"
+                        role="button"
+                        data-cap="The Quiet Floor, Guindy. 2,800 sq ft, ₹48 lakh"
+                    >
+                        <img
+                            src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=70"
+                            alt="The Quiet Floor"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <div class="cap">
+                            <b>The Quiet Floor</b>
+                            <span>Guindy</span>
+                        </div>
+                    </div>
+
+
+                    <!-- Project 5 -->
+
+                    <div
+                        class="tile rv"
+                        data-cat="living"
+                        tabindex="0"
+                        role="button"
+                        data-cap="Courtyard Villa, Mylapore. 2,100 sq ft, ₹54 lakh"
+                    >
+                        <img
+                            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=70"
+                            alt="Courtyard Villa"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <div class="cap">
+                            <b>Courtyard Villa</b>
+                            <span>Mylapore</span>
+                        </div>
+                    </div>
+
+
+                    <!-- Project 6 -->
+
+                    <div
+                        class="tile rv"
+                        data-cat="bedroom"
+                        tabindex="0"
+                        role="button"
+                        data-cap="Blue Hour Suite, ECR. 410 sq ft, ₹9 lakh"
+                    >
+                        <img
+                            src="https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=900&q=70"
+                            alt="Blue Hour Suite"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <div class="cap">
+                            <b>Blue Hour Suite</b>
+                            <span>ECR</span>
+                        </div>
+                    </div>
+
+
+                    <!-- Project 7 -->
+
+                    <div
+                        class="tile rv"
+                        data-cat="kitchen"
+                        tabindex="0"
+                        role="button"
+                        data-cap="Brass Island Kitchen, T. Nagar. 210 sq ft, ₹9.2 lakh"
+                    >
+                        <img
+                            src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=70"
+                            alt="Brass Island Kitchen"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <div class="cap">
+                            <b>Brass Island Kitchen</b>
+                            <span>T. Nagar</span>
+                        </div>
+                    </div>
+
+
+                    <!-- Project 8 -->
+
+                    <div
+                        class="tile rv"
+                        data-cat="office"
+                        tabindex="0"
+                        role="button"
+                        data-cap="Studio Verde, OMR. 1,600 sq ft, ₹26 lakh"
+                    >
+                        <img
+                            src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=70"
+                            alt="Studio Verde"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <div class="cap">
+                            <b>Studio Verde</b>
+                            <span>OMR</span>
+                        </div>
+                    </div>
+
+
+                    <!-- Project 9 -->
+
+                    <div
+                        class="tile rv"
+                        data-cat="living"
+                        tabindex="0"
+                        role="button"
+                        data-cap="Marina Penthouse, Adyar. 3,200 sq ft, ₹88 lakh"
+                    >
+                        <img
+                            src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=70"
+                            alt="Marina Penthouse"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <div class="cap">
+                            <b>Marina Penthouse</b>
+                            <span>Adyar</span>
+                        </div>
+                    </div>
+
+
+                    <!-- Project 10 -->
+
+                    <div
+                        class="tile rv"
+                        data-cat="bedroom"
+                        tabindex="0"
+                        role="button"
+                        data-cap="Cloud Kids Room, Porur. 240 sq ft, ₹4.8 lakh"
+                    >
+                        <img
+                            src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=900&q=70"
+                            alt="Cloud Kids Room"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <div class="cap">
+                            <b>Cloud Kids Room</b>
+                            <span>Porur</span>
+                        </div>
+                    </div>
+
+
+                    <!-- Project 11 -->
+
+                    <div
+                        class="tile rv"
+                        data-cat="kitchen"
+                        tabindex="0"
+                        role="button"
+                        data-cap="Copper Pantry, Nungambakkam. 150 sq ft, ₹6.1 lakh"
+                    >
+                        <img
+                            src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?auto=format&fit=crop&w=900&q=70"
+                            alt="Copper Pantry"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <div class="cap">
+                            <b>Copper Pantry</b>
+                            <span>Nungambakkam</span>
+                        </div>
+                    </div>
+
+
+                    <!-- Project 12 -->
+
+                    <div
+                        class="tile rv"
+                        data-cat="office"
+                        tabindex="0"
+                        role="button"
+                        data-cap="Atrium Co-working, Thoraipakkam. 4,000 sq ft, ₹70 lakh"
+                    >
+                        <img
+                            src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=70"
+                            alt="Atrium Co-working"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <div class="cap">
+                            <b>Atrium Co-working</b>
+                            <span>Thoraipakkam</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <p style="margin-top:24px;font-size:.9rem"></p>
+
+            </div>
+        </section>
+
+
+        <!-- ================= IMAGE LIGHTBOX ================= -->
+
+        <div id="lb" role="dialog" aria-label="Project preview">
+
+            <div>
+                <div class="lbimg"></div>
+
+                <p style="margin-top:14px"></p>
+
+                <small>
+                    Click anywhere or press Esc to close
+                </small>
+            </div>
+
+        </div>
+
+        
+
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="wrap grid">
+
+            <!-- About -->
+
+            <div>
+                <h3 class="flogo"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path class="arch" d="M7 36V19a13 13 0 0 1 26 0v17"/><path class="eb" d="M15 14v15M15 14h10M15 21.5h6M15 29h10"/><circle class="bulb" cx="27.5" cy="21.5" r="2.2" fill="var(--gold)" stroke="none"/><path d="M3 36.5h34" stroke="var(--gold)"/></svg><span>Elora Studio</span></h3>
+
+                <p>
+                    Thoughtful homes and workplaces across Chennai
+                    since 2015.
+                </p>
+            </div>
+
+
+            <!-- Quick Links -->
+
+            <div>
+                <a href="about.html">About</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="services.html">Services</a>
+                <a href="process.html">Process</a>
+                
+                <a href="quote.html">Get a Quote</a>
+                <a href="contact.html">Contact</a>
+                <a href="booking.html">Book a Visit</a>
+            </div>
+
+
+            <!-- Studio Hours -->
+
+            <div>
+                <p>
+                    Studio hours<br>
+                    Mon to Sat, 9:30 am to 6:30 pm
+                </p>
+            </div>
+
+
+            <!-- Contact Details -->
+
+            <div>
+                <p>
+                    27 Cotton Mill Road, Nungambakkam<br>
+                    Chennai 600034<br>
+                    +91 77084 84377<br>
+                    pavithraaselvam7@gmail.com
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- Copyright -->
+
+        <div class="wrap">
+            <p style="margin-top:32px;font-size:.85rem;opacity:.7">
+                © 2026 Elora Studio. Student project with sample content.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <!-- WhatsApp Button -->
+
+    <a class="wa" href="https://wa.me/919876543210">
+        WhatsApp us
+    </a>
+
+
+    <!-- Main JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
